@@ -1,0 +1,26 @@
+﻿<Window x:Class="RecipeServer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Recipe Server Management" Height="450" Width="600" Background="#F0F0F0">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Server Status: " FontSize="16" VerticalAlignment="Center"/>
+            <TextBlock x:Name="StatusText" Text="Running" FontSize="16" FontWeight="Bold" Foreground="Green" VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <GroupBox Header="Server Logs" Grid.Row="1">
+            <ListBox x:Name="LogListBox" Background="Black" Foreground="LightGreen" FontFamily="Consolas" ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+        </GroupBox>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Clear Logs" Width="100" Margin="5" Padding="5" Click="ClearLogs_Click"/>
+            <Button Content="Stop Server" Width="100" Margin="5" Padding="5" Background="#FFC1C1"/>
+        </StackPanel>
+    </Grid>
+</Window>

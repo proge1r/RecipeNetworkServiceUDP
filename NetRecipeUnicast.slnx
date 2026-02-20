@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NetRecipeUnicast/RecipeServer.csproj" />
+  <Project Path="RecipeClient/RecipeClient.csproj" Id="9b21c557-7d78-4db4-8a7e-2e285f13c61f" />
+</Solution>
